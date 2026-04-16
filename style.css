@@ -2,6 +2,7 @@ body {
     margin: 0;
     padding: 20px;
     font-family: Arial, Helvetica, sans-serif;
+    background:#d1bea8;
 }
 
 h1 {
@@ -18,10 +19,10 @@ h1 {
 }
 
 .item {
-    border: 2px solid brown;
+    border: 2px solid #483c32;
     width: 220px;
-    background-color: white;
     text-align: center;
+    background: white;
 }
 
 .item img {
@@ -34,6 +35,13 @@ h1 {
     font-size: 14px;
     margin-top: 5px;
     color: #5a3e2b;
+    font-weight: bold;
+}
+
+.desc {
+    font-size: 11px;
+    color: gray;
+    margin: 3px 8px;
 }
 
 .price {
@@ -44,13 +52,12 @@ h1 {
 
 .order {
     text-align: center;
-    margin-top: 30px;
+    margin-top: 25px;
 }
 
 .shop {
     font-size: 18px;
     color: #635147;
-    margin-bottom: 5px;
 }
 
 .text {
@@ -59,9 +66,17 @@ h1 {
     margin-bottom: 10px;
 }
 
-.link {
-    font-size: 16px;
-    color: brown;
-    text-decoration: underline;
+.btn {
+    padding: 10px 20px;
+    background: #635147;
+    color: white;
+    border: none;
     cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: gray;
 }
